@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background-color: #00cc6d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Tarjetas de contenido */
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #d18b21;
+    margin-top: 0;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+/* Estilo para imágenes dentro de las cards */
+.card img {
+    display: block;       /* Para poder centrar */
+    margin: 15px auto 0;  /* Centrado horizontal y separación superior */
+    border-radius: 15px;  /* Bordes redondeados */
+    max-width: 100%;      /* Responsivo */
+    height: auto;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    .card {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 15px;
+        font-size: 18px;
+    }
+    .card h3 {
+        font-size: 18px;
+    }
+    .card p {
+        font-size: 14px;
+    }
+    footer {
+        font-size: 14px;
+    }
+}
